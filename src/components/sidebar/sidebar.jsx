@@ -239,13 +239,6 @@ const Sidebar = ({ isSidebarOpen }) => {
       {/* User Profile Section */}
       <div className="p-4 border-t border-slate-600/50">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-gradient-to-br from-cyan-500 to-cyan-600 rounded-full flex items-center justify-center shadow-lg">
-            <PersonOutlineIcon fontSize="small" className="text-white" />
-          </div>
-          <div>
-            <p className="text-white text-sm font-medium">Admin User</p>
-            <p className="text-cyan-300 text-xs">Vice President</p>
-          </div>
         </div>
       </div>
 
